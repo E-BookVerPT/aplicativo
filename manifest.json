@@ -1,0 +1,18 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Tratar Dor nas Costas em Casa",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "Aplicativo Tratar Dor nas Costas",
+  "start_url": "/",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "https://e-bookverpt.github.io/vite.svg",
+      "type": "image/svg+xml"
+    }
+  ],
+  "description": "É um aplicativo para ajudar tratar dor nas costas em casa"
+}
